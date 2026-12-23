@@ -1,0 +1,35 @@
+# Gradle caches and generated output
+.gradle/
+.kotlin/
+build/
+out/
+*.class
+*.log
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+
+# Local credentials and agent state
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+*.pem
+*.key
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local scaffolding, duplicate checkouts, and recording preparation
+/boostlingo/
+/RECORDING_TALKING_POINTS.md
